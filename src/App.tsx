@@ -1,3 +1,4 @@
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { AppProvider, useApp } from './context/AppContext.tsx';
 import { AppShell } from './components/layout/AppShell.tsx';
 import { OnboardingModal } from './components/modals/OnboardingModal.tsx';
@@ -79,6 +80,7 @@ export default function App() {
         <RouteView />
       </AppShell>
       <OnboardingModal />
+      <SpeedInsights />
     </AppProvider>
   );
 }
