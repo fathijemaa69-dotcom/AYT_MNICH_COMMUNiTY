@@ -1,0 +1,282 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --ayt-accent: #7c3aed;
+  --ayt-accent-2: #2563eb;
+  --ayt-canvas: #f4f6fb;
+  --ayt-surface: #ffffff;
+  --ayt-surface-elevated: #eef2f9;
+  --ayt-border: rgba(15, 23, 42, 0.1);
+  --ayt-glow: rgba(124, 58, 237, 0.18);
+  --font-display: 'Plus Jakarta Sans', 'Cairo', system-ui, sans-serif;
+  --font-body: 'DM Sans', 'Cairo', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+.dark {
+  --ayt-accent: #8b5cf6;
+  --ayt-accent-2: #3b82f6;
+  --ayt-canvas: #060913;
+  --ayt-surface: #0c1222;
+  --ayt-surface-elevated: #121b33;
+  --ayt-border: rgba(148, 163, 184, 0.14);
+  --ayt-glow: rgba(139, 92, 246, 0.24);
+}
+
+.dark[data-theme="midnight"] {
+  --ayt-canvas: #040714;
+  --ayt-surface: #091026;
+  --ayt-surface-elevated: #10193a;
+  --ayt-accent: #3b82f6;
+  --ayt-accent-2: #6366f1;
+}
+
+.dark[data-theme="aurora"] {
+  --ayt-canvas: #040b14;
+  --ayt-surface: #091624;
+  --ayt-surface-elevated: #0f2136;
+  --ayt-accent: #06b6d4;
+  --ayt-accent-2: #8b5cf6;
+}
+
+.dark[data-theme="crimson"] {
+  --ayt-canvas: #0c060b;
+  --ayt-surface: #150b15;
+  --ayt-surface-elevated: #1f1220;
+  --ayt-accent: #ec4899;
+  --ayt-accent-2: #8b5cf6;
+}
+
+.dark[data-theme="emerald"] {
+  --ayt-canvas: #040c0c;
+  --ayt-surface: #091718;
+  --ayt-surface-elevated: #0f2426;
+  --ayt-accent: #10b981;
+  --ayt-accent-2: #3b82f6;
+}
+
+/* 12 Cultural & Regional Visual Themes */
+.dark[data-theme="morocco"] {
+  --ayt-canvas: #0e0608;
+  --ayt-surface: #180c10;
+  --ayt-surface-elevated: #241319;
+  --ayt-accent: #dc2626;
+  --ayt-accent-2: #16a34a;
+  --ayt-glow: rgba(220, 38, 38, 0.28);
+}
+
+.dark[data-theme="palestine"] {
+  --ayt-canvas: #070908;
+  --ayt-surface: #0f1512;
+  --ayt-surface-elevated: #17211c;
+  --ayt-accent: #16a34a;
+  --ayt-accent-2: #dc2626;
+  --ayt-glow: rgba(22, 163, 74, 0.26);
+}
+
+.dark[data-theme="japan"] {
+  --ayt-canvas: #0d080c;
+  --ayt-surface: #171015;
+  --ayt-surface-elevated: #241820;
+  --ayt-accent: #f43f5e;
+  --ayt-accent-2: #f9a8d4;
+  --ayt-glow: rgba(244, 63, 94, 0.26);
+}
+
+.dark[data-theme="france"] {
+  --ayt-canvas: #060814;
+  --ayt-surface: #0d1226;
+  --ayt-surface-elevated: #151c38;
+  --ayt-accent: #2563eb;
+  --ayt-accent-2: #ef4444;
+  --ayt-glow: rgba(37, 99, 235, 0.26);
+}
+
+.dark[data-theme="germany"] {
+  --ayt-canvas: #0b0907;
+  --ayt-surface: #15110d;
+  --ayt-surface-elevated: #211b14;
+  --ayt-accent: #f59e0b;
+  --ayt-accent-2: #dc2626;
+  --ayt-glow: rgba(245, 158, 11, 0.25);
+}
+
+.dark[data-theme="spain"] {
+  --ayt-canvas: #100807;
+  --ayt-surface: #1b0f0c;
+  --ayt-surface-elevated: #291611;
+  --ayt-accent: #ea580c;
+  --ayt-accent-2: #facc15;
+  --ayt-glow: rgba(234, 88, 12, 0.26);
+}
+
+.dark[data-theme="turkey"] {
+  --ayt-canvas: #100608;
+  --ayt-surface: #1c0c10;
+  --ayt-surface-elevated: #2a1218;
+  --ayt-accent: #e11d48;
+  --ayt-accent-2: #fb7185;
+  --ayt-glow: rgba(225, 29, 72, 0.28);
+}
+
+.dark[data-theme="usa"] {
+  --ayt-canvas: #050814;
+  --ayt-surface: #0b1124;
+  --ayt-surface-elevated: #131c38;
+  --ayt-accent: #3b82f6;
+  --ayt-accent-2: #dc2626;
+  --ayt-glow: rgba(59, 130, 246, 0.26);
+}
+
+.dark[data-theme="uk"] {
+  --ayt-canvas: #050914;
+  --ayt-surface: #0a1226;
+  --ayt-surface-elevated: #121e3b;
+  --ayt-accent: #1d4ed8;
+  --ayt-accent-2: #e11d48;
+  --ayt-glow: rgba(29, 78, 216, 0.26);
+}
+
+.dark[data-theme="brazil"] {
+  --ayt-canvas: #040d08;
+  --ayt-surface: #0a1810;
+  --ayt-surface-elevated: #11261a;
+  --ayt-accent: #22c55e;
+  --ayt-accent-2: #eab308;
+  --ayt-glow: rgba(34, 197, 94, 0.26);
+}
+
+.dark[data-theme="china"] {
+  --ayt-canvas: #100606;
+  --ayt-surface: #1b0b0b;
+  --ayt-surface-elevated: #2a1212;
+  --ayt-accent: #dc2626;
+  --ayt-accent-2: #f59e0b;
+  --ayt-glow: rgba(220, 38, 38, 0.28);
+}
+
+.dark[data-theme="korea"] {
+  --ayt-canvas: #070813;
+  --ayt-surface: #0f1224;
+  --ayt-surface-elevated: #181c36;
+  --ayt-accent: #ef4444;
+  --ayt-accent-2: #3b82f6;
+  --ayt-glow: rgba(99, 102, 241, 0.26);
+}
+
+html {
+  font-family: var(--font-body);
+  scroll-behavior: smooth;
+}
+
+html[data-font-scale="compact"] {
+  font-size: 14.5px;
+}
+
+html[data-font-scale="normal"] {
+  font-size: 15.5px;
+}
+
+html[data-font-scale="large"] {
+  font-size: 17px;
+}
+
+html[dir="rtl"] {
+  font-family: 'Cairo', 'DM Sans', system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--ayt-canvas);
+  color: #0f172a;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.dark body {
+  color: #f1f5f9;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.ayt-surface {
+  background-color: var(--ayt-surface);
+  border: 1px solid var(--ayt-border);
+}
+
+.ayt-glass {
+  background-color: color-mix(in srgb, var(--ayt-surface) 82%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--ayt-border);
+}
+
+.ayt-btn-primary {
+  background: linear-gradient(135deg, var(--ayt-accent), var(--ayt-accent-2));
+  color: #ffffff;
+  transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), opacity 160ms ease, box-shadow 160ms ease;
+}
+
+.ayt-btn-primary:hover {
+  opacity: 0.94;
+  box-shadow: 0 8px 24px -8px var(--ayt-glow);
+}
+
+.ayt-btn-primary:active {
+  transform: scale(0.98);
+}
+
+.ayt-ambient-bg {
+  background-image:
+    radial-gradient(640px 360px at 10% -4%, rgba(139, 92, 246, 0.14), transparent 65%),
+    radial-gradient(560px 320px at 92% 0%, rgba(59, 130, 246, 0.12), transparent 65%);
+}
+
+html:not(.dark) .ayt-ambient-bg {
+  background-image:
+    radial-gradient(640px 360px at 10% -4%, rgba(124, 58, 237, 0.08), transparent 65%),
+    radial-gradient(560px 320px at 92% 0%, rgba(37, 99, 235, 0.07), transparent 65%);
+}
+
+.ayt-focus:focus-visible {
+  outline: 2px solid var(--ayt-accent);
+  outline-offset: 2px;
+}
+
+html[data-reduced-motion="true"] * {
+  animation-duration: 0.01ms !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.24);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.42);
+}

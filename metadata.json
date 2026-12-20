@@ -1,0 +1,6 @@
+{
+  "name": "AYT MNICH COMMUNITY",
+  "description": "An all-in-one digital community, social networking, gaming, messaging, and creative marketplace platform built on a scalable modular foundation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
